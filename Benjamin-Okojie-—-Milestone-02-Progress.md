@@ -1,7 +1,8 @@
 # Work Completed
 
 * Implement student booking interface
-- Built the core student-facing booking screen aligned with Milestone 01 wireframes.
+
+> Built the core student-facing booking screen aligned with Milestone 01 wireframes.
 
 - Set up the UI flow for viewing professors and selecting an appointment slot.
 
